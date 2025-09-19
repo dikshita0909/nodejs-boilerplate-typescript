@@ -1,0 +1,35 @@
+export const messages: { [key: string]: any } = {
+  success: {
+    SIGN_UP_SUCCESS: "User sign-up successfull",
+    DATA_FOUND: "Data found.",
+    DATA_NOT_FOUND: "No Records found",
+    SIGN_IN_SUCCESS: "Sign-in Successful.",
+    REGISTER_SUCCESS: "Registered successfully.",
+    USER_UPDATE_SUCCESS: "User Updated Successfully.",
+    STATUS_UPDATE_SUCCESS: "Status Updated Successfully.",
+    TODO_UPDATE_SUCCESS: "Todo Updated Successfully.",
+    UPDATE_SUCCESS: "Data Updated Successfully.",
+    DATA_ADDED: "Data Added Successfully.",
+    DELETION_SUCCESS: "Data Deleted Successfully.",
+    PASSWORD_REQUIRED: "Password is required.",
+    FILE_UPLOADED: "File uploaded successfully.",
+  },
+  error: {
+    EMAIL_EXIST: "Email you ntered already registered!",
+    INVALID_DETAILS: "Please enter valid details.",
+    MISSING_DETAILS: "Please fill all the required fields!",
+    FILE_NOT_UPLOADED: "There was an issue on uploading the file",
+    USER_NOT_FOUND: "User not found!",
+    LOGIN_INVALID: "Email and password do not match.",
+    ACCESS_DENIED:
+      "Oops! We couldn't process your request. Please verify your details and try again.",
+    INVALID_COORDINATES: "invalid map coordinates.",
+    ALREADY_ADDED: "This data has already been added and cannot be added again",
+    CODE_REQUIRED: "PIN is required. Please enter your PIN.",
+    /* Auth */
+    "AUTH-001": "Authentication token is missing",
+    "AUTH-002": "Decryption fails",
+    "AUTH-003": "Token data is blank or not defined",
+    "AUTH-004": "Authentication token is expired",
+  },
+};
